@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raster data
+*.tif
+*.tiff
+*.jp2
+*.hdf
+*.h5
+*.SAFE
+*.zip
+
+# Local AOI files
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+# Credentials
+.env
+*.json
+credentials/
+secrets/
+
+# Google Cloud
+service-account*.json
+
+# Temporary files
+/tmp/
+temp/
